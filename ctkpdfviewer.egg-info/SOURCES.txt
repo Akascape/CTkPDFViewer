@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+ctkpdfviewer/__init__.py
+ctkpdfviewer/ctk_pdf_viewer.py
+ctkpdfviewer/ctk_pdf_viewer_navigate.py
+ctkpdfviewer.egg-info/PKG-INFO
+ctkpdfviewer.egg-info/SOURCES.txt
+ctkpdfviewer.egg-info/dependency_links.txt
+ctkpdfviewer.egg-info/requires.txt
+ctkpdfviewer.egg-info/top_level.txt
